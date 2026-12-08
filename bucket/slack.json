@@ -1,5 +1,5 @@
 {
-    "version": "4.53.287",
+    "version": "4.53.304",
     "description": "Collaboration software",
     "homepage": "https://slack.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.287/slack-4.53.287-full.nupkg",
-            "hash": "sha1:aa8e73744b00fad80789454fe64676511d96f099"
+            "url": "https://downloads.slack-edge.com/desktop-releases/windows/x64/4.53.304/slack-4.53.304-full.nupkg",
+            "hash": "sha1:2d24255e58618848eb6da7cf222e2b030bbdd0e2"
         }
     },
     "extract_dir": "lib\\net45",

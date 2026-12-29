@@ -1,5 +1,5 @@
 {
-    "version": "6.2.2.b2",
+    "version": "6.2.2.b3",
     "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc.",
     "homepage": "https://hiddify.com/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.2.2.b2/Hiddify-Windows-Portable-x64.zip",
-            "hash": "31f76a0b0570629bb7bdffaf85f6cb759e9035e485e338334bb7d5752ede5de8"
+            "url": "https://github.com/hiddify/hiddify-app/releases/download/v6.2.2.b3/Hiddify-Windows-Portable-x64.zip",
+            "hash": "91f185bc72c3a8bc00471bc431b3799b2a28a850d2c8a3d50c3fd123a47e0000"
         }
     },
     "extract_dir": "hiddify-next",
